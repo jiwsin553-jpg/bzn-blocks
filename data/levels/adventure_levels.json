@@ -1,4 +1,4 @@
-﻿{
+{
     "version":  1,
     "note":  "Adventure levels. goal_type: score | lines | cells | crystals. moves = 0 means unlimited.",
     "levels":  [

@@ -25,14 +25,14 @@ func _ready() -> void:
 	_apply_display()
 
 	root = Control.new()
-	root.set_anchors_preset(Control.PRESET_FULL_RECT)
+	root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.mouse_filter = Control.MOUSE_FILTER_PASS
 	add_child(root)
 
 	_fade = ColorRect.new()
 	_fade.color = Color(0, 0, 0, 0)
 	_fade.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_fade.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_fade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	add_child(_fade)
 
 	get_viewport().size_changed.connect(_on_viewport_resized)
@@ -41,6 +41,48 @@ func _ready() -> void:
 		call_deferred("_run_autotest")
 	elif OS.get_cmdline_user_args().has("--uitest"):
 		call_deferred("_run_uitest")
+	elif OS.get_cmdline_user_args().has("--shots"):
+		call_deferred("_run_shots")
+
+
+func _run_shots() -> void:
+	await get_tree().create_timer(0.7).timeout
+	_save_shot("menu")
+	show_game("classic")
+	await get_tree().create_timer(0.9).timeout
+	if Game.pieces.size() > 0:
+		var mask := Game.board.to_mask()
+		var options := BoardSolver.placements(mask, Game.pieces[0]["cells"])
+		if not options.is_empty():
+			Game.try_place(0, (options[0] as Dictionary)["origin"])
+	await get_tree().create_timer(0.7).timeout
+	_save_shot("game")
+	show_adventure()
+	await get_tree().create_timer(0.7).timeout
+	_save_shot("adventure")
+	show_daily()
+	await get_tree().create_timer(0.7).timeout
+	_save_shot("daily")
+	show_themes()
+	await get_tree().create_timer(0.7).timeout
+	_save_shot("themes")
+	show_stats()
+	await get_tree().create_timer(0.7).timeout
+	_save_shot("stats")
+	show_settings()
+	await get_tree().create_timer(0.7).timeout
+	_save_shot("settings")
+	get_tree().quit(0)
+
+
+func _save_shot(name: String) -> void:
+	var image := get_viewport().get_texture().get_image()
+	if image == null:
+		print("SHOT FAILED ", name)
+		return
+	var path := "user://shot_%s.png" % name
+	image.save_png(path)
+	print("SHOT ", ProjectSettings.globalize_path(path))
 
 
 func _run_uitest() -> void:
@@ -142,7 +184,7 @@ func show_screen(screen: Control, with_fade: bool = true) -> void:
 		current.queue_free()
 		current = null
 	screen.main = self
-	screen.set_anchors_preset(Control.PRESET_FULL_RECT)
+	screen.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.add_child(screen)
 	current = screen
 	_busy = false
@@ -200,7 +242,7 @@ func show_events() -> void:
 func toast(message: String) -> void:
 	var label := UIKit.outlined_label(message, 24, ThemeMgr.color("text"),
 		ThemeMgr.color("bg_bottom"), 6)
-	label.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
+	label.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)
 	label.position = Vector2(get_viewport().get_visible_rect().size.x * 0.5 - 140,
 		get_viewport().get_visible_rect().size.y - 190)
 	label.size = Vector2(280, 48)

@@ -68,7 +68,7 @@ func _calendar(today: String) -> Control:
 		if not bool(entry.get("empty", false)):
 			var day_label := UIKit.make_label(str(entry["day"]), 16,
 				ThemeMgr.color("text"), HORIZONTAL_ALIGNMENT_CENTER)
-			day_label.set_anchors_preset(Control.PRESET_FULL_RECT)
+			day_label.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 			if bool(entry.get("completed", false)):
 				day_label.add_theme_color_override("font_color", ThemeMgr.color("gold"))
 			if bool(entry.get("is_today", false)):

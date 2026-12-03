@@ -92,7 +92,7 @@ func _build_board() -> void:
 	board_holder.clip_contents = false
 	content.add_child(board_holder)
 	board_view = BoardView.new()
-	board_view.set_anchors_preset(Control.PRESET_FULL_RECT)
+	board_view.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	board_view.reduced_motion = bool(Save.get_setting("reduce_motion", false))
 	board_view.colorblind_symbols = bool(Save.get_setting("colorblind", false))
 	board_view.high_contrast = bool(Save.get_setting("high_contrast", false))
@@ -206,7 +206,7 @@ func _on_combo_changed(count: int, idle: int) -> void:
 		return
 	var dots := ""
 	for i in Game.combo.max_idle:
-		dots += "●" if i < (Game.combo.max_idle - idle) else "○"
+		dots += "â—" if i < (Game.combo.max_idle - idle) else "â—‹"
 	combo_label.text = Loc.t("combo") + " x" + str(count) + "   " + dots
 
 
@@ -255,7 +255,7 @@ func _on_perfect(gained: int, _sets: int) -> void:
 	Audio.haptic("heavy")
 	var banner := UIKit.outlined_label(Loc.t("perfect_clear"), 44, ThemeMgr.color("gold"),
 		ThemeMgr.color("bg_bottom"), 10)
-	banner.set_anchors_preset(Control.PRESET_CENTER)
+	banner.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
 	banner.size = Vector2(640, 90)
 	banner.position = board_holder.get_global_rect().get_center() - Vector2(320, 45) - get_global_rect().position
 	add_child(banner)
@@ -273,7 +273,7 @@ func _on_perfect(gained: int, _sets: int) -> void:
 func _on_record(score: int) -> void:
 	var label := UIKit.outlined_label(Loc.t("new_record"), 30, ThemeMgr.color("gold"),
 		ThemeMgr.color("bg_bottom"), 8)
-	label.set_anchors_preset(Control.PRESET_CENTER_TOP)
+	label.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
 	label.position = Vector2(0, 220)
 	label.size = Vector2(get_viewport().get_visible_rect().size.x, 48)
 	label.modulate = Color(1, 1, 1, 0)
@@ -639,12 +639,12 @@ func _stats_grid(box: VBoxContainer, summary: Dictionary) -> void:
 
 func _make_overlay() -> Control:
 	var layer := Control.new()
-	layer.set_anchors_preset(Control.PRESET_FULL_RECT)
+	layer.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	layer.mouse_filter = Control.MOUSE_FILTER_STOP
 	layer.z_index = 100
 	var dim := ColorRect.new()
 	dim.color = Color(0, 0, 0, 0.74)
-	dim.set_anchors_preset(Control.PRESET_FULL_RECT)
+	dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	layer.add_child(dim)
 	add_child(layer)
 	_overlay = layer
@@ -653,7 +653,7 @@ func _make_overlay() -> Control:
 
 func _panel_into(layer: Control) -> VBoxContainer:
 	var center := CenterContainer.new()
-	center.set_anchors_preset(Control.PRESET_FULL_RECT)
+	center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	layer.add_child(center)
 	var panel := UIKit.make_panel(Color(ThemeMgr.color("bg_top"), 0.98), 26, 2, ThemeMgr.color("board_edge"))
 	panel.custom_minimum_size = Vector2(580, 0)

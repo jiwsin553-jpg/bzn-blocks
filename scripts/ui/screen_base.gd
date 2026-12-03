@@ -11,15 +11,15 @@ var _margin: MarginContainer
 
 
 func _ready() -> void:
-	set_anchors_preset(Control.PRESET_FULL_RECT)
+	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	background = Background.new()
 	background.reduced = bool(Save.get_setting("reduce_motion", false))
 	add_child(background)
-	background.set_anchors_preset(Control.PRESET_FULL_RECT)
+	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 
 	_margin = MarginContainer.new()
 	add_child(_margin)
-	_margin.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	UIKit.apply_safe_area(_margin)
 
 	content = UIKit.vbox(12)
