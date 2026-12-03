@@ -1,0 +1,906 @@
+﻿{
+    "version":  1,
+    "note":  "Adventure levels. goal_type: score | lines | cells | crystals. moves = 0 means unlimited.",
+    "levels":  [
+                   {
+                       "id":  1,
+                       "goal_type":  "score",
+                       "target":  500,
+                       "moves":  0,
+                       "seed":  112648,
+                       "theme":  "classic_blue",
+                       "reward":  12
+                   },
+                   {
+                       "id":  2,
+                       "goal_type":  "score",
+                       "target":  590,
+                       "moves":  0,
+                       "seed":  120567,
+                       "theme":  "classic_blue",
+                       "reward":  14
+                   },
+                   {
+                       "id":  3,
+                       "goal_type":  "score",
+                       "target":  680,
+                       "moves":  0,
+                       "seed":  128486,
+                       "theme":  "classic_blue",
+                       "reward":  16
+                   },
+                   {
+                       "id":  4,
+                       "goal_type":  "score",
+                       "target":  770,
+                       "moves":  0,
+                       "seed":  136405,
+                       "theme":  "classic_blue",
+                       "reward":  18
+                   },
+                   {
+                       "id":  5,
+                       "goal_type":  "score",
+                       "target":  860,
+                       "moves":  0,
+                       "seed":  144324,
+                       "theme":  "classic_blue",
+                       "reward":  20
+                   },
+                   {
+                       "id":  6,
+                       "goal_type":  "score",
+                       "target":  950,
+                       "moves":  0,
+                       "seed":  152243,
+                       "theme":  "classic_blue",
+                       "reward":  22
+                   },
+                   {
+                       "id":  7,
+                       "goal_type":  "score",
+                       "target":  1040,
+                       "moves":  0,
+                       "seed":  160162,
+                       "theme":  "classic_blue",
+                       "reward":  24
+                   },
+                   {
+                       "id":  8,
+                       "goal_type":  "score",
+                       "target":  1130,
+                       "moves":  0,
+                       "seed":  168081,
+                       "theme":  "classic_blue",
+                       "reward":  26
+                   },
+                   {
+                       "id":  9,
+                       "goal_type":  "score",
+                       "target":  1220,
+                       "moves":  0,
+                       "seed":  176000,
+                       "theme":  "classic_blue",
+                       "reward":  28
+                   },
+                   {
+                       "id":  10,
+                       "goal_type":  "score",
+                       "target":  1310,
+                       "moves":  22,
+                       "seed":  183919,
+                       "theme":  "classic_blue",
+                       "reward":  30
+                   },
+                   {
+                       "id":  11,
+                       "goal_type":  "lines",
+                       "target":  7,
+                       "moves":  0,
+                       "seed":  191838,
+                       "theme":  "classic_blue",
+                       "reward":  32
+                   },
+                   {
+                       "id":  12,
+                       "goal_type":  "lines",
+                       "target":  7,
+                       "moves":  0,
+                       "seed":  199757,
+                       "theme":  "classic_blue",
+                       "reward":  34
+                   },
+                   {
+                       "id":  13,
+                       "goal_type":  "lines",
+                       "target":  7,
+                       "moves":  0,
+                       "seed":  207676,
+                       "theme":  "midnight",
+                       "reward":  36
+                   },
+                   {
+                       "id":  14,
+                       "goal_type":  "lines",
+                       "target":  7,
+                       "moves":  0,
+                       "seed":  215595,
+                       "theme":  "midnight",
+                       "reward":  38
+                   },
+                   {
+                       "id":  15,
+                       "goal_type":  "lines",
+                       "target":  8,
+                       "moves":  0,
+                       "seed":  223514,
+                       "theme":  "midnight",
+                       "reward":  40
+                   },
+                   {
+                       "id":  16,
+                       "goal_type":  "lines",
+                       "target":  8,
+                       "moves":  0,
+                       "seed":  231433,
+                       "theme":  "midnight",
+                       "reward":  42
+                   },
+                   {
+                       "id":  17,
+                       "goal_type":  "lines",
+                       "target":  8,
+                       "moves":  0,
+                       "seed":  239352,
+                       "theme":  "midnight",
+                       "reward":  44
+                   },
+                   {
+                       "id":  18,
+                       "goal_type":  "lines",
+                       "target":  8,
+                       "moves":  0,
+                       "seed":  247271,
+                       "theme":  "midnight",
+                       "reward":  46
+                   },
+                   {
+                       "id":  19,
+                       "goal_type":  "lines",
+                       "target":  8,
+                       "moves":  0,
+                       "seed":  255190,
+                       "theme":  "midnight",
+                       "reward":  48
+                   },
+                   {
+                       "id":  20,
+                       "goal_type":  "lines",
+                       "target":  9,
+                       "moves":  24,
+                       "seed":  263109,
+                       "theme":  "midnight",
+                       "reward":  50
+                   },
+                   {
+                       "id":  21,
+                       "goal_type":  "cells",
+                       "target":  93,
+                       "moves":  0,
+                       "seed":  271028,
+                       "theme":  "midnight",
+                       "reward":  52
+                   },
+                   {
+                       "id":  22,
+                       "goal_type":  "cells",
+                       "target":  96,
+                       "moves":  0,
+                       "seed":  278947,
+                       "theme":  "midnight",
+                       "reward":  54
+                   },
+                   {
+                       "id":  23,
+                       "goal_type":  "cells",
+                       "target":  99,
+                       "moves":  0,
+                       "seed":  286866,
+                       "theme":  "midnight",
+                       "reward":  56
+                   },
+                   {
+                       "id":  24,
+                       "goal_type":  "cells",
+                       "target":  102,
+                       "moves":  0,
+                       "seed":  294785,
+                       "theme":  "midnight",
+                       "reward":  58
+                   },
+                   {
+                       "id":  25,
+                       "goal_type":  "cells",
+                       "target":  105,
+                       "moves":  0,
+                       "seed":  302704,
+                       "theme":  "aurora",
+                       "reward":  60
+                   },
+                   {
+                       "id":  26,
+                       "goal_type":  "cells",
+                       "target":  108,
+                       "moves":  0,
+                       "seed":  310623,
+                       "theme":  "aurora",
+                       "reward":  62
+                   },
+                   {
+                       "id":  27,
+                       "goal_type":  "cells",
+                       "target":  111,
+                       "moves":  0,
+                       "seed":  318542,
+                       "theme":  "aurora",
+                       "reward":  64
+                   },
+                   {
+                       "id":  28,
+                       "goal_type":  "cells",
+                       "target":  114,
+                       "moves":  0,
+                       "seed":  326461,
+                       "theme":  "aurora",
+                       "reward":  66
+                   },
+                   {
+                       "id":  29,
+                       "goal_type":  "cells",
+                       "target":  117,
+                       "moves":  0,
+                       "seed":  334380,
+                       "theme":  "aurora",
+                       "reward":  68
+                   },
+                   {
+                       "id":  30,
+                       "goal_type":  "cells",
+                       "target":  120,
+                       "moves":  26,
+                       "seed":  342299,
+                       "theme":  "aurora",
+                       "reward":  70
+                   },
+                   {
+                       "id":  31,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  0,
+                       "seed":  350218,
+                       "theme":  "aurora",
+                       "reward":  72
+                   },
+                   {
+                       "id":  32,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  0,
+                       "seed":  358137,
+                       "theme":  "aurora",
+                       "reward":  74
+                   },
+                   {
+                       "id":  33,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  0,
+                       "seed":  366056,
+                       "theme":  "aurora",
+                       "reward":  76
+                   },
+                   {
+                       "id":  34,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  0,
+                       "seed":  373975,
+                       "theme":  "aurora",
+                       "reward":  78
+                   },
+                   {
+                       "id":  35,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  0,
+                       "seed":  381894,
+                       "theme":  "aurora",
+                       "reward":  80
+                   },
+                   {
+                       "id":  36,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  0,
+                       "seed":  389813,
+                       "theme":  "aurora",
+                       "reward":  82
+                   },
+                   {
+                       "id":  37,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  0,
+                       "seed":  397732,
+                       "theme":  "neon",
+                       "reward":  84
+                   },
+                   {
+                       "id":  38,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  0,
+                       "seed":  405651,
+                       "theme":  "neon",
+                       "reward":  86
+                   },
+                   {
+                       "id":  39,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  0,
+                       "seed":  413570,
+                       "theme":  "neon",
+                       "reward":  88
+                   },
+                   {
+                       "id":  40,
+                       "goal_type":  "crystals",
+                       "target":  3,
+                       "moves":  28,
+                       "seed":  421489,
+                       "theme":  "neon",
+                       "reward":  90
+                   },
+                   {
+                       "id":  41,
+                       "goal_type":  "score",
+                       "target":  4100,
+                       "moves":  0,
+                       "seed":  429408,
+                       "theme":  "neon",
+                       "reward":  92
+                   },
+                   {
+                       "id":  42,
+                       "goal_type":  "score",
+                       "target":  4190,
+                       "moves":  0,
+                       "seed":  437327,
+                       "theme":  "neon",
+                       "reward":  94
+                   },
+                   {
+                       "id":  43,
+                       "goal_type":  "score",
+                       "target":  4280,
+                       "moves":  0,
+                       "seed":  445246,
+                       "theme":  "neon",
+                       "reward":  96
+                   },
+                   {
+                       "id":  44,
+                       "goal_type":  "score",
+                       "target":  4370,
+                       "moves":  0,
+                       "seed":  453165,
+                       "theme":  "neon",
+                       "reward":  98
+                   },
+                   {
+                       "id":  45,
+                       "goal_type":  "score",
+                       "target":  4460,
+                       "moves":  0,
+                       "seed":  461084,
+                       "theme":  "neon",
+                       "reward":  100
+                   },
+                   {
+                       "id":  46,
+                       "goal_type":  "score",
+                       "target":  4550,
+                       "moves":  0,
+                       "seed":  469003,
+                       "theme":  "neon",
+                       "reward":  102
+                   },
+                   {
+                       "id":  47,
+                       "goal_type":  "score",
+                       "target":  4640,
+                       "moves":  0,
+                       "seed":  476922,
+                       "theme":  "neon",
+                       "reward":  104
+                   },
+                   {
+                       "id":  48,
+                       "goal_type":  "score",
+                       "target":  4730,
+                       "moves":  0,
+                       "seed":  484841,
+                       "theme":  "neon",
+                       "reward":  106
+                   },
+                   {
+                       "id":  49,
+                       "goal_type":  "score",
+                       "target":  4820,
+                       "moves":  0,
+                       "seed":  492760,
+                       "theme":  "candy",
+                       "reward":  108
+                   },
+                   {
+                       "id":  50,
+                       "goal_type":  "score",
+                       "target":  4910,
+                       "moves":  30,
+                       "seed":  500679,
+                       "theme":  "candy",
+                       "reward":  110
+                   },
+                   {
+                       "id":  51,
+                       "goal_type":  "lines",
+                       "target":  15,
+                       "moves":  0,
+                       "seed":  508598,
+                       "theme":  "candy",
+                       "reward":  112
+                   },
+                   {
+                       "id":  52,
+                       "goal_type":  "lines",
+                       "target":  15,
+                       "moves":  0,
+                       "seed":  516517,
+                       "theme":  "candy",
+                       "reward":  114
+                   },
+                   {
+                       "id":  53,
+                       "goal_type":  "lines",
+                       "target":  15,
+                       "moves":  0,
+                       "seed":  524436,
+                       "theme":  "candy",
+                       "reward":  116
+                   },
+                   {
+                       "id":  54,
+                       "goal_type":  "lines",
+                       "target":  15,
+                       "moves":  0,
+                       "seed":  532355,
+                       "theme":  "candy",
+                       "reward":  118
+                   },
+                   {
+                       "id":  55,
+                       "goal_type":  "lines",
+                       "target":  16,
+                       "moves":  0,
+                       "seed":  540274,
+                       "theme":  "candy",
+                       "reward":  120
+                   },
+                   {
+                       "id":  56,
+                       "goal_type":  "lines",
+                       "target":  16,
+                       "moves":  0,
+                       "seed":  548193,
+                       "theme":  "candy",
+                       "reward":  122
+                   },
+                   {
+                       "id":  57,
+                       "goal_type":  "lines",
+                       "target":  16,
+                       "moves":  0,
+                       "seed":  556112,
+                       "theme":  "candy",
+                       "reward":  124
+                   },
+                   {
+                       "id":  58,
+                       "goal_type":  "lines",
+                       "target":  16,
+                       "moves":  0,
+                       "seed":  564031,
+                       "theme":  "candy",
+                       "reward":  126
+                   },
+                   {
+                       "id":  59,
+                       "goal_type":  "lines",
+                       "target":  16,
+                       "moves":  0,
+                       "seed":  571950,
+                       "theme":  "candy",
+                       "reward":  128
+                   },
+                   {
+                       "id":  60,
+                       "goal_type":  "lines",
+                       "target":  17,
+                       "moves":  32,
+                       "seed":  579869,
+                       "theme":  "candy",
+                       "reward":  130
+                   },
+                   {
+                       "id":  61,
+                       "goal_type":  "cells",
+                       "target":  213,
+                       "moves":  0,
+                       "seed":  587788,
+                       "theme":  "crystal",
+                       "reward":  132
+                   },
+                   {
+                       "id":  62,
+                       "goal_type":  "cells",
+                       "target":  216,
+                       "moves":  0,
+                       "seed":  595707,
+                       "theme":  "crystal",
+                       "reward":  134
+                   },
+                   {
+                       "id":  63,
+                       "goal_type":  "cells",
+                       "target":  219,
+                       "moves":  0,
+                       "seed":  603626,
+                       "theme":  "crystal",
+                       "reward":  136
+                   },
+                   {
+                       "id":  64,
+                       "goal_type":  "cells",
+                       "target":  222,
+                       "moves":  0,
+                       "seed":  611545,
+                       "theme":  "crystal",
+                       "reward":  138
+                   },
+                   {
+                       "id":  65,
+                       "goal_type":  "cells",
+                       "target":  225,
+                       "moves":  0,
+                       "seed":  619464,
+                       "theme":  "crystal",
+                       "reward":  140
+                   },
+                   {
+                       "id":  66,
+                       "goal_type":  "cells",
+                       "target":  228,
+                       "moves":  0,
+                       "seed":  627383,
+                       "theme":  "crystal",
+                       "reward":  142
+                   },
+                   {
+                       "id":  67,
+                       "goal_type":  "cells",
+                       "target":  231,
+                       "moves":  0,
+                       "seed":  635302,
+                       "theme":  "crystal",
+                       "reward":  144
+                   },
+                   {
+                       "id":  68,
+                       "goal_type":  "cells",
+                       "target":  234,
+                       "moves":  0,
+                       "seed":  643221,
+                       "theme":  "crystal",
+                       "reward":  146
+                   },
+                   {
+                       "id":  69,
+                       "goal_type":  "cells",
+                       "target":  237,
+                       "moves":  0,
+                       "seed":  651140,
+                       "theme":  "crystal",
+                       "reward":  148
+                   },
+                   {
+                       "id":  70,
+                       "goal_type":  "cells",
+                       "target":  240,
+                       "moves":  34,
+                       "seed":  659059,
+                       "theme":  "crystal",
+                       "reward":  150
+                   },
+                   {
+                       "id":  71,
+                       "goal_type":  "crystals",
+                       "target":  4,
+                       "moves":  0,
+                       "seed":  666978,
+                       "theme":  "crystal",
+                       "reward":  152
+                   },
+                   {
+                       "id":  72,
+                       "goal_type":  "crystals",
+                       "target":  4,
+                       "moves":  0,
+                       "seed":  674897,
+                       "theme":  "crystal",
+                       "reward":  154
+                   },
+                   {
+                       "id":  73,
+                       "goal_type":  "crystals",
+                       "target":  4,
+                       "moves":  0,
+                       "seed":  682816,
+                       "theme":  "rainbow",
+                       "reward":  156
+                   },
+                   {
+                       "id":  74,
+                       "goal_type":  "crystals",
+                       "target":  4,
+                       "moves":  0,
+                       "seed":  690735,
+                       "theme":  "rainbow",
+                       "reward":  158
+                   },
+                   {
+                       "id":  75,
+                       "goal_type":  "crystals",
+                       "target":  5,
+                       "moves":  0,
+                       "seed":  698654,
+                       "theme":  "rainbow",
+                       "reward":  160
+                   },
+                   {
+                       "id":  76,
+                       "goal_type":  "crystals",
+                       "target":  5,
+                       "moves":  0,
+                       "seed":  706573,
+                       "theme":  "rainbow",
+                       "reward":  162
+                   },
+                   {
+                       "id":  77,
+                       "goal_type":  "crystals",
+                       "target":  5,
+                       "moves":  0,
+                       "seed":  714492,
+                       "theme":  "rainbow",
+                       "reward":  164
+                   },
+                   {
+                       "id":  78,
+                       "goal_type":  "crystals",
+                       "target":  5,
+                       "moves":  0,
+                       "seed":  722411,
+                       "theme":  "rainbow",
+                       "reward":  166
+                   },
+                   {
+                       "id":  79,
+                       "goal_type":  "crystals",
+                       "target":  5,
+                       "moves":  0,
+                       "seed":  730330,
+                       "theme":  "rainbow",
+                       "reward":  168
+                   },
+                   {
+                       "id":  80,
+                       "goal_type":  "crystals",
+                       "target":  5,
+                       "moves":  36,
+                       "seed":  738249,
+                       "theme":  "rainbow",
+                       "reward":  170
+                   },
+                   {
+                       "id":  81,
+                       "goal_type":  "score",
+                       "target":  7700,
+                       "moves":  0,
+                       "seed":  746168,
+                       "theme":  "rainbow",
+                       "reward":  172
+                   },
+                   {
+                       "id":  82,
+                       "goal_type":  "score",
+                       "target":  7790,
+                       "moves":  0,
+                       "seed":  754087,
+                       "theme":  "rainbow",
+                       "reward":  174
+                   },
+                   {
+                       "id":  83,
+                       "goal_type":  "score",
+                       "target":  7880,
+                       "moves":  0,
+                       "seed":  762006,
+                       "theme":  "rainbow",
+                       "reward":  176
+                   },
+                   {
+                       "id":  84,
+                       "goal_type":  "score",
+                       "target":  7970,
+                       "moves":  0,
+                       "seed":  769925,
+                       "theme":  "rainbow",
+                       "reward":  178
+                   },
+                   {
+                       "id":  85,
+                       "goal_type":  "score",
+                       "target":  8060,
+                       "moves":  0,
+                       "seed":  777844,
+                       "theme":  "amoled",
+                       "reward":  180
+                   },
+                   {
+                       "id":  86,
+                       "goal_type":  "score",
+                       "target":  8150,
+                       "moves":  0,
+                       "seed":  785763,
+                       "theme":  "amoled",
+                       "reward":  182
+                   },
+                   {
+                       "id":  87,
+                       "goal_type":  "score",
+                       "target":  8240,
+                       "moves":  0,
+                       "seed":  793682,
+                       "theme":  "amoled",
+                       "reward":  184
+                   },
+                   {
+                       "id":  88,
+                       "goal_type":  "score",
+                       "target":  8330,
+                       "moves":  0,
+                       "seed":  801601,
+                       "theme":  "amoled",
+                       "reward":  186
+                   },
+                   {
+                       "id":  89,
+                       "goal_type":  "score",
+                       "target":  8420,
+                       "moves":  0,
+                       "seed":  809520,
+                       "theme":  "amoled",
+                       "reward":  188
+                   },
+                   {
+                       "id":  90,
+                       "goal_type":  "score",
+                       "target":  8510,
+                       "moves":  38,
+                       "seed":  817439,
+                       "theme":  "amoled",
+                       "reward":  190
+                   },
+                   {
+                       "id":  91,
+                       "goal_type":  "lines",
+                       "target":  23,
+                       "moves":  0,
+                       "seed":  825358,
+                       "theme":  "amoled",
+                       "reward":  192
+                   },
+                   {
+                       "id":  92,
+                       "goal_type":  "lines",
+                       "target":  23,
+                       "moves":  0,
+                       "seed":  833277,
+                       "theme":  "amoled",
+                       "reward":  194
+                   },
+                   {
+                       "id":  93,
+                       "goal_type":  "lines",
+                       "target":  23,
+                       "moves":  0,
+                       "seed":  841196,
+                       "theme":  "amoled",
+                       "reward":  196
+                   },
+                   {
+                       "id":  94,
+                       "goal_type":  "lines",
+                       "target":  23,
+                       "moves":  0,
+                       "seed":  849115,
+                       "theme":  "amoled",
+                       "reward":  198
+                   },
+                   {
+                       "id":  95,
+                       "goal_type":  "lines",
+                       "target":  24,
+                       "moves":  0,
+                       "seed":  857034,
+                       "theme":  "amoled",
+                       "reward":  200
+                   },
+                   {
+                       "id":  96,
+                       "goal_type":  "lines",
+                       "target":  24,
+                       "moves":  0,
+                       "seed":  864953,
+                       "theme":  "amoled",
+                       "reward":  202
+                   },
+                   {
+                       "id":  97,
+                       "goal_type":  "lines",
+                       "target":  24,
+                       "moves":  0,
+                       "seed":  872872,
+                       "theme":  "minimal",
+                       "reward":  204
+                   },
+                   {
+                       "id":  98,
+                       "goal_type":  "lines",
+                       "target":  24,
+                       "moves":  0,
+                       "seed":  880791,
+                       "theme":  "minimal",
+                       "reward":  206
+                   },
+                   {
+                       "id":  99,
+                       "goal_type":  "lines",
+                       "target":  24,
+                       "moves":  0,
+                       "seed":  888710,
+                       "theme":  "minimal",
+                       "reward":  208
+                   },
+                   {
+                       "id":  100,
+                       "goal_type":  "lines",
+                       "target":  25,
+                       "moves":  40,
+                       "seed":  896629,
+                       "theme":  "minimal",
+                       "reward":  210
+                   }
+               ]
+}

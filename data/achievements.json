@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "achievements": [
+    { "id": "first_game",  "type": "games",     "target": 1,    "name": { "en": "First Drop", "pt_BR": "Primeira Peça" }, "desc": { "en": "Finish your first game", "pt_BR": "Termine sua primeira partida" } },
+    { "id": "score_1k",    "type": "best_score","target": 1000, "name": { "en": "Getting Warm", "pt_BR": "Aquecendo" }, "desc": { "en": "Reach 1,000 points", "pt_BR": "Alcance 1.000 pontos" } },
+    { "id": "score_5k",    "type": "best_score","target": 5000, "name": { "en": "Block Artist", "pt_BR": "Artista dos Blocos" }, "desc": { "en": "Reach 5,000 points", "pt_BR": "Alcance 5.000 pontos" } },
+    { "id": "score_10k",   "type": "best_score","target": 10000,"name": { "en": "Grid Master", "pt_BR": "Mestre da Grade" }, "desc": { "en": "Reach 10,000 points", "pt_BR": "Alcance 10.000 pontos" } },
+    { "id": "score_25k",   "type": "best_score","target": 25000,"name": { "en": "Unstoppable", "pt_BR": "Imparável" }, "desc": { "en": "Reach 25,000 points", "pt_BR": "Alcance 25.000 pontos" } },
+    { "id": "combo_5",     "type": "max_combo", "target": 5,    "name": { "en": "Chain Reaction", "pt_BR": "Reação em Cadeia" }, "desc": { "en": "Reach a x5 combo", "pt_BR": "Alcance um combo x5" } },
+    { "id": "combo_10",    "type": "max_combo", "target": 10,   "name": { "en": "Perfect Flow", "pt_BR": "Fluxo Perfeito" }, "desc": { "en": "Reach a x10 combo", "pt_BR": "Alcance um combo x10" } },
+    { "id": "combo_20",    "type": "max_combo", "target": 20,   "name": { "en": "Beyond Reason", "pt_BR": "Além da Razão" }, "desc": { "en": "Reach a x20 combo", "pt_BR": "Alcance um combo x20" } },
+    { "id": "lines_100",   "type": "lines",     "target": 100,  "name": { "en": "Clean Sweep", "pt_BR": "Varredura" }, "desc": { "en": "Clear 100 lines", "pt_BR": "Elimine 100 linhas" } },
+    { "id": "lines_1000",  "type": "lines",     "target": 1000, "name": { "en": "Line Machine", "pt_BR": "Máquina de Linhas" }, "desc": { "en": "Clear 1,000 lines", "pt_BR": "Elimine 1.000 linhas" } },
+    { "id": "blocks_1000", "type": "blocks",    "target": 1000, "name": { "en": "Brick by Brick", "pt_BR": "Tijolo por Tijolo" }, "desc": { "en": "Place 1,000 blocks", "pt_BR": "Posicione 1.000 blocos" } },
+    { "id": "perfect_1",   "type": "perfect",   "target": 1,    "name": { "en": "Spotless", "pt_BR": "Impecável" }, "desc": { "en": "Get a Perfect Clear", "pt_BR": "Faça um Perfect Clear" } },
+    { "id": "perfect_10",  "type": "perfect",   "target": 10,   "name": { "en": "Immaculate", "pt_BR": "Imaculado" }, "desc": { "en": "Get 10 Perfect Clears", "pt_BR": "Faça 10 Perfect Clears" } },
+    { "id": "level_10",    "type": "levels",    "target": 10,   "name": { "en": "Explorer", "pt_BR": "Explorador" }, "desc": { "en": "Complete 10 levels", "pt_BR": "Complete 10 fases" } },
+    { "id": "level_50",    "type": "levels",    "target": 50,   "name": { "en": "Pathfinder", "pt_BR": "Desbravador" }, "desc": { "en": "Complete 50 levels", "pt_BR": "Complete 50 fases" } },
+    { "id": "level_100",   "type": "levels",    "target": 100,  "name": { "en": "Legend", "pt_BR": "Lenda" }, "desc": { "en": "Complete all 100 levels", "pt_BR": "Complete todas as 100 fases" } },
+    { "id": "daily_7",     "type": "streak",    "target": 7,    "name": { "en": "Weekly Ritual", "pt_BR": "Ritual Semanal" }, "desc": { "en": "Play 7 days in a row", "pt_BR": "Jogue 7 dias seguidos" } },
+    { "id": "daily_30",    "type": "streak",    "target": 30,   "name": { "en": "Dedication", "pt_BR": "Dedicação" }, "desc": { "en": "Play 30 days in a row", "pt_BR": "Jogue 30 dias seguidos" } }
+  ]
+}

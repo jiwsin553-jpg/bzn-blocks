@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "note": "Seasonal events. months are 1-12. theme is applied when the event starts.",
+  "events": [
+    { "id": "winter",    "months": [12, 1, 2],  "name_key": "season_christmas", "theme": "crystal", "target": 3000 },
+    { "id": "spring",    "months": [3, 4, 5],   "name_key": "season_easter",    "theme": "candy",   "target": 2500 },
+    { "id": "summer",    "months": [6, 7, 8],   "name_key": "season_summer",    "theme": "aurora",  "target": 2800 },
+    { "id": "halloween", "months": [9, 10, 11], "name_key": "season_halloween", "theme": "neon",    "target": 3200 },
+    { "id": "newyear",   "months": [12, 1],     "name_key": "season_newyear",   "theme": "rainbow", "target": 4000 }
+  ]
+}

@@ -1,0 +1,119 @@
+name: Build iOS IPA
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GODOT_VERSION: "4.3-stable"
+  GODOT_DIR: "4.3.stable"
+  EXPORT_NAME: "iOS"
+  PROJECT_DIR: "."
+
+jobs:
+  build-ios:
+    name: Export and package (unsigned)
+    runs-on: macos-14
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          xcode-select -p
+
+      - name: Install Godot ${{ env.GODOT_VERSION }}
+        run: |
+          set -e
+          curl -sSL -o /tmp/godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_macos.universal.zip"
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          sudo mv "/tmp/godot/Godot.app" /Applications/Godot.app
+          sudo ln -sf /Applications/Godot.app/Contents/MacOS/Godot /usr/local/bin/godot
+          godot --version
+
+      - name: Install export templates
+        run: |
+          set -e
+          curl -sSL -o /tmp/templates.tpz "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz"
+          mkdir -p "$HOME/Library/Application Support/Godot/export_templates"
+          rm -rf "/tmp/tpl"
+          unzip -q /tmp/templates.tpz -d /tmp/tpl
+          rm -rf "$HOME/Library/Application Support/Godot/export_templates/${GODOT_DIR}"
+          mv /tmp/tpl/templates "$HOME/Library/Application Support/Godot/export_templates/${GODOT_DIR}"
+          ls "$HOME/Library/Application Support/Godot/export_templates/${GODOT_DIR}" | head -20
+
+      - name: Import project
+        run: godot --headless --path "$PROJECT_DIR" --import
+
+      - name: Run automated tests
+        run: godot --headless --path "$PROJECT_DIR" --script res://tests/test_runner.gd
+
+      - name: Run gameplay simulation
+        run: godot --headless --path "$PROJECT_DIR" -- --autotest
+
+      - name: Export Xcode project
+        run: |
+          set -e
+          mkdir -p build/ios
+          godot --headless --path "$PROJECT_DIR" --export-release "$EXPORT_NAME" build/ios
+          find build/ios -maxdepth 2 -type d | sort
+
+      - name: Build the app bundle
+        id: xcode
+        run: |
+          set -e
+          PROJECT=$(find build/ios -maxdepth 2 -name "*.xcodeproj" | head -n 1)
+          if [ -z "$PROJECT" ]; then echo "No Xcode project generated"; exit 1; fi
+          echo "project=$PROJECT" >> "$GITHUB_OUTPUT"
+          SCHEME=$(xcodebuild -list -project "$PROJECT" -json | python3 -c "import json,sys;print(json.load(sys.stdin)['project']['schemes'][0])")
+          echo "scheme=$SCHEME" >> "$GITHUB_OUTPUT"
+          echo "Building scheme $SCHEME"
+          xcodebuild \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath build/xcode \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_ENTITLEMENTS="" \
+            build
+
+      - name: Package unsigned IPA
+        run: |
+          set -e
+          APP=$(find build/xcode -name "*.app" -maxdepth 6 | head -n 1)
+          if [ -z "$APP" ]; then echo "No .app produced"; exit 1; fi
+          echo "Packaging $APP"
+          rm -rf build/package && mkdir -p build/package/Payload
+          cp -R "$APP" build/package/Payload/
+          cd build/package
+          zip -qry ../BznBlocks-unsigned.ipa Payload
+          cd -
+          ls -lh build/BznBlocks-unsigned.ipa
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BznBlocks-unsigned-ipa
+          path: build/BznBlocks-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload Xcode project
+        uses: actions/upload-artifact@v4
+        with:
+          name: BznBlocks-xcode-project
+          path: build/ios
+          if-no-files-found: warn
+          retention-days: 14

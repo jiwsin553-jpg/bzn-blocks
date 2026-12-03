@@ -1,0 +1,26 @@
+# Godot
+.godot/
+*.translation
+export.cfg
+export_credentials.cfg
+
+# Build outputs
+build/
+*.ipa
+*.apk
+*.aab
+*.app
+*.dSYM
+*.xcarchive
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "board": {
+    "rows": 8,
+    "cols": 8
+  },
+  "score": {
+    "per_cell": 1,
+    "line_points": { "1": 10, "2": 20, "3": 60, "4": 120, "5": 200, "6": 300 },
+    "multi_line_formula": true,
+    "multi_line_multiplier": 10,
+    "perfect_clear_bonus": 300,
+    "perfect_clear_bonus_after_sets": 0
+  },
+  "combo": {
+    "max_idle_plays": 2,
+    "start_multiplier": 1
+  },
+  "generator": {
+    "guarantee_solvable": true,
+    "max_attempts": 80,
+    "recovery_weight": 0.30,
+    "neutral_weight": 0.45,
+    "challenge_weight": 0.25,
+    "repeat_penalty": 0.55
+  },
+  "gameplay": {
+    "tray_size": 3,
+    "continue_enabled": true,
+    "continue_limit": 1,
+    "perfect_clear_min_sets": 0
+  },
+  "progression": {
+    "adventure_levels": 100,
+    "daily_history_days": 400
+  },
+  "audio": {
+    "music_db": -16.0,
+    "sfx_db": -5.0,
+    "default_music": true,
+    "default_sfx": true,
+    "default_haptics": true
+  },
+  "accessibility": {
+    "reduce_motion": false,
+    "high_contrast": false,
+    "colorblind_symbols": false,
+    "fps_limit": 60
+  }
+}
