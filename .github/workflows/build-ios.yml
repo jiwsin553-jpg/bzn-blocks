@@ -70,7 +70,7 @@ jobs:
         id: xcode
         run: |
           set -e
-          PROJECT=$(find build/ios -maxdepth 2 -name "*.xcodeproj" | head -n 1)
+          PROJECT=$(find build -maxdepth 3 -name "*.xcodeproj" | head -n 1)
           if [ -z "$PROJECT" ]; then echo "No Xcode project generated"; exit 1; fi
           echo "project=$PROJECT" >> "$GITHUB_OUTPUT"
           SCHEME=$(xcodebuild -list -project "$PROJECT" -json | python3 -c "import json,sys;print(json.load(sys.stdin)['project']['schemes'][0])")
@@ -114,6 +114,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: BznBlocks-xcode-project
-          path: build/ios
+          path: |
+            build/ios
+            build/ios.xcodeproj
           if-no-files-found: warn
           retention-days: 14
