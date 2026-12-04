@@ -226,7 +226,7 @@ Saída em `user://shot_*.png` (no Windows, `%APPDATA%\Godot\app_userdata\Bzn Blo
 
 ## Build do IPA (iOS)
 
-O repositório já inclui o workflow `.github/workflows/build-ios.yml`, que roda em **macOS 14** e produz um **IPA sem assinatura**:
+O repositório já inclui o workflow `.github/workflows/build-ios.yml`, que roda em **macOS 15** e produz um **IPA sem assinatura**:
 
 1. Instala Godot 4.3-stable e os export templates.
 2. Importa o projeto.
